@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hide any iframes injected by the Talisman extension */
+iframe[src^="chrome-extension://fijngjgcjhjmmpcmkeiomlglpeiijkld"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 240 6% 10%;
+    --card-foreground: 0 0% 100%;
+    --border: 0 0% 20%;
+    --input: 240 4% 16%;
+    --ring: 207 89% 36%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-aceguard-dark-bg text-aceguard-text-primary;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #000017;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #002A54;
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #0061B8;
+  }
+}
+
+@layer base {
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-rajdhani), system-ui, sans-serif;
+    letter-spacing: 0.05em;
+  }
+
+  button, a, .micro-label {
+    font-family: var(--font-rajdhani), var(--font-inter), sans-serif;
+  }
+}

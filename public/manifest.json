@@ -1,0 +1,31 @@
+{
+    "name": "AceGuard - Bot Detection Platform",
+    "short_name": "AceGuard",
+    "description": "The first bot detection subnet on Bittensor. Protecting digital trust through AI-powered detection.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#000017",
+    "theme_color": "#0061B8",
+    "orientation": "portrait-primary",
+    "icons": [
+      {
+        "src": "/android-chrome-192x192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "/android-chrome-512x512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/apple-touch-icon.png",
+        "sizes": "180x180",
+        "type": "image/png"
+      }
+    ],
+    "categories": ["technology", "cybersecurity", "blockchain"],
+    "screenshots": []
+  }
